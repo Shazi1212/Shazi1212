@@ -32,7 +32,7 @@ const hmsk = {
   currentBuild: "Einfach-Fahrschule - AI-powered SaaS for German driving schools",
   personalHub:  "hmsk.life",
   company:      "brandilyst.de",
-  vibeCoding:   "Claude Opus 4.6 - 23 sessions, 14800 msgs, 3.2M tokens",
+  vibeCoding:   "Claude Opus 4.7 - 23 sessions, 14800 msgs, 20M+ tokens",
 };
 ```
 
