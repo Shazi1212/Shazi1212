@@ -2,9 +2,9 @@
 
 **I build software that takes the manual work out of a business: AI assistants, automations, data pipelines and the apps people run them from.**
 
-I take a problem from the first conversation to a system running in production, and then keep it running. Co-founder and CEO of [Brandilyst](https://brandilyst.de), based in Germany. Before that, five years in enterprise IT at GSK, Marelli and Huntsman. I work in English and German.
+Hi, I'm Hafiz. I take a problem from the first conversation to a system running in production, and then keep it running. I live in Germany and co-founded [Brandilyst](https://brandilyst.de), where I do this for small and mid-sized companies. Before that, five years in enterprise IT at GSK, Marelli and Huntsman. I work in English and German.
 
-**[Tell me what is eating your team's time](https://brandilyst.de/contact.html)** · [LinkedIn](https://linkedin.com/in/hmskconnect) · [hmsk.life](https://hmsk.life)
+**[Tell me what is eating your team's time](https://hmsk.life/#contact)** · [hmsk.life](https://hmsk.life) · [LinkedIn](https://linkedin.com/in/hmskconnect)
 
 <a href="https://shazi1212.github.io/year-in-glass/"><img src="https://raw.githubusercontent.com/Shazi1212/year-in-glass/main/docs/year-in-glass.webp" width="100%" alt="Glass marbles pour into a long case, one for every GitHub contribution of my last year. The dividers lift out and the hills slump."></a>
 
@@ -79,4 +79,4 @@ All open source under MIT. Most run entirely in your browser, with no account an
 
 ## Work with me
 
-Bring one task your team repeats every week. I will tell you whether it is worth automating, and what it would take. **[Write to me](https://brandilyst.de/contact.html)** or message me on [LinkedIn](https://linkedin.com/in/hmskconnect).
+Bring one task your team repeats every week. I will tell you whether it is worth automating, and what it would take. **[Write to me on hmsk.life](https://hmsk.life/#contact)**, it comes straight to me, or message me on [LinkedIn](https://linkedin.com/in/hmskconnect).
