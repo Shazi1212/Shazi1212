@@ -1,169 +1,82 @@
-<div align="center">
+# Hafiz Khalid
 
-![wave](https://capsule-render.vercel.app/api?type=waving&color=0d1117,1a1a2e,F5C518&height=180&section=header)
+**I build software that takes the manual work out of a business: AI assistants, automations, data pipelines and the apps people run them from.**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F5C518&center=true&vCenter=true&multiline=true&width=750&height=80&lines=Helping+DACH%2FEU+SMEs+scale+with+AI+workflows+%F0%9F%87%A9%F0%9F%87%AA;AI+that+fails+is+not+a+tech+problem+%E2%80%94+it%27s+an+adoption+problem;Automate.+Scale.+Lead.+%E2%80%94+brandilyst.de+%F0%9F%9A%80)](https://hmsk.life)
+I take a problem from the first conversation to a system running in production, and then keep it running. Co-founder and CEO of [Brandilyst](https://brandilyst.de), based in Germany. Before that, five years in enterprise IT at GSK, Marelli and Huntsman. I work in English and German.
 
-<br/>
+**[Tell me what is eating your team's time](https://brandilyst.de/contact.html)** · [LinkedIn](https://linkedin.com/in/hmskconnect) · [hmsk.life](https://hmsk.life)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shazi1212&label=Profile%20Views&color=F5C518&style=for-the-badge)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hmskconnect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hmskconnect)
-[![Personal](https://img.shields.io/badge/%F0%9F%8C%90%20hmsk.life-1a1a2e?style=for-the-badge)](https://hmsk.life)
-[![Brandilyst](https://img.shields.io/badge/%F0%9F%8F%A2%20brandilyst.de-F5C518?style=for-the-badge&logoColor=black)](https://brandilyst.de)
+<a href="https://shazi1212.github.io/year-in-glass/"><img src="https://raw.githubusercontent.com/Shazi1212/year-in-glass/main/docs/year-in-glass.webp" width="100%" alt="Glass marbles pour into a long case, one for every GitHub contribution of my last year. The dividers lift out and the hills slump."></a>
 
-</div>
+<p align="center"><b>My last year on GitHub: one glass marble for every contribution.</b><br><a href="https://shazi1212.github.io/year-in-glass/">Pull out the dividers yourself</a> · <a href="https://github.com/Shazi1212/year-in-glass">See how it works, or make yours</a></p>
 
----
+## Systems I have built
 
-## About Me
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://einfach-fahrschule.de"><img src="assets/driving-school.jpg" width="100%" alt="Inbox that collects a driving school's enquiries from every channel, with sample data"></a><br><b><a href="https://einfach-fahrschule.de">Einfach Fahrschule: a whole business in one system</a></b><br>Software for German driving schools. An AI assistant answers enquiries on the website, WhatsApp, email and phone. Student files, lessons and exams live in the same place.</td>
+<td width="50%" valign="top"><a href="https://brandilyst.de/case-study-ops-app.html"><img src="assets/ops.jpg" width="100%" alt="Team board showing what needs a decision and who waits on whom, with sample data"></a><br><b><a href="https://brandilyst.de/case-study-ops-app.html">One app in place of a 27-tab spreadsheet</a></b><br>The old dashboard had stopped counting and nobody noticed. The new app counts from the work itself. 884 leads and 1,581 post entries moved across.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://brandilyst.de/case-study-automation.html"><img src="assets/morning.jpg" width="100%" alt="Morning overview page for one client, with sample data"></a><br><b><a href="https://brandilyst.de/case-study-automation.html">60 recurring jobs, one page each morning</a></b><br>Reports, posts, backups and inbox drafts run on schedule. One page at 06:45 says what ran and what needs a person.</td>
+<td valign="top"><a href="https://brandilyst.de/case-study-bank-costs.html"><img src="assets/costs.jpg" width="100%" alt="Cost dashboard with sample numbers"></a><br><b><a href="https://brandilyst.de/case-study-bank-costs.html">Two bank exports, one cost dashboard</a></b><br>A 240-line Python script names every one of 252 bank rows by rule and matches payouts across two accounts.</td>
+</tr>
+</table>
 
-```typescript
-const hmsk = {
-  name:         "Hafiz Muhammad Sharoz Khalid",
-  alias:        "HMSK",
-  location:     "Germany",
-  languages:    ["English (Professional)", "German (Professional)", "Urdu (Native)"],
-  roles: [
-    "Co-Founder and CEO @ Brandilyst (Germany) - brandilyst.de",
-    "Founder @ Sourcechain Solutions (Portugal)",
-    "AI Transformation Consultant",
-  ],
-  mission:      "AI does not fail because of technology. It fails because of adoption.",
-  currentBuild: "Einfach-Fahrschule - AI-powered SaaS for German driving schools",
-  personalHub:  "hmsk.life",
-  company:      "brandilyst.de",
-  vibeCoding:   "Claude Opus 4.7 - 23 sessions, 14800 msgs, 20M+ tokens",
-};
-```
+Screenshots show sample data. The last three are from our own company, where we can show everything, including what they do not solve.
 
-> "AI does not fail because of technology - it fails because of adoption."
+**From [Brandilyst client projects](https://brandilyst.de/case-studies.html):**
 
----
+| Client | What changed | Built with |
+|---|---|---|
+| E-commerce price intelligence | **90% less** manual data preparation, 100,000+ product rows standardised | Python, BigQuery, Looker Studio |
+| Marketing and advertising firm | **20 hours a week** freed, 5,000+ daily entries automated, storage costs down 30% | Docker, Cloud Run, BigQuery, Dataform |
+| Remote patient monitoring | **70% less** manual data work, each customer sees only their own data | AWS, PostgreSQL, Databricks, Qlik Sense |
 
-## My Ventures
+## What I can build for you
 
-| | Venture | Role | Focus |
-|:---:|:---|:---|:---|
-| 🏢 | [brandilyst.de](https://brandilyst.de) — Germany | Co-Founder and CEO | AI-first digital transformation for SMEs |
-| 🌍 | [sourcechainsolutions.com](https://www.sourcechainsolutions.com) — Portugal | Founder | IT consulting and automation |
-| 🚗 | [einfach-fahrschule.de](https://einfach-fahrschule.de) — Germany | Builder | AI-powered SaaS for German driving schools |
+| You need | I work with |
+|---|---|
+| **AI that does real work**: assistants on chat, email, WhatsApp and phone, answers from your own documents, agents that draft and a person who approves | Claude, OpenAI, RAG, Qdrant, MCP, Python, FastAPI |
+| **Web and mobile apps**: customer portals, CRMs, internal tools, SaaS, shops | TypeScript, Next.js, React, Node.js, PostgreSQL, Prisma, Tailwind, Stripe, Capacitor |
+| **Automation**: reports, invoices, inboxes and hand-overs that run by themselves | Python, n8n, Make, APIs and webhooks, scheduled jobs |
+| **Data and dashboards**: one set of numbers everyone trusts | BigQuery, SQL, ETL pipelines, Looker Studio |
+| **Hosting and operations**: deployment, backups, monitoring | Docker, Linux, Coolify, Cloudflare, Vercel, GitHub Actions |
+| **Enterprise IT**: service desk, asset management, device rollouts | ServiceNow, Nexthink (certified), Windows, SCCM, ITIL |
 
----
+## Code you can read
 
-## Tech Stack
+Client and product code is private. These are open.
 
-### AI and Automation
+- **[A year in glass](https://github.com/Shazi1212/year-in-glass)**: the film above. Physics, glass and sound written from scratch in JavaScript and WebGL 2, no libraries.
+- **[A bot that teaches itself a game](https://github.com/Shazi1212/claude-game-pack)**: attempt 1 scores 0, attempt 394 beats it.
+- **[A film drawn from a song](https://github.com/Shazi1212/claude-visual-pack)**: Python finds every kick, clap and hi-hat and turns each into a move.
+- **[A film that scores itself](https://github.com/Shazi1212/claude-score-pack)**: Python reads the film's source code and synthesises a sound for every motion.
+- **[Invoices with XRechnung export](https://github.com/Shazi1212/hmsk-invoice)**: writes the e-invoice format German law is moving to. [Try it](https://hmsk.life/tools/invoice/), no account.
 
-![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
+<details>
+<summary><b>All 28 free tools I have released</b></summary>
 
-### Development
+All open source under MIT. Most run entirely in your browser, with no account and nothing uploaded. Each link opens the tool's page; the code is in the repository `hmsk-<name>`.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+| For | Tools |
+|---|---|
+| **Getting paid** | [Invoice](https://hmsk.life/tools/invoice/) · [Quote](https://hmsk.life/tools/quote/) · [E-invoice viewer and checker](https://hmsk.life/tools/e-rechnung/) · [E-invoice deadline](https://hmsk.life/tools/e-invoice-deadline/) · [Late-payment interest](https://hmsk.life/tools/late-payment/) · [Hourly rate](https://hmsk.life/tools/rate-calculator/) · [Time tracker](https://hmsk.life/tools/time-tracker/) |
+| **Tax and money** | [VAT helper](https://hmsk.life/tools/vat-helper/) · [Kleinunternehmer check](https://hmsk.life/tools/kleinunternehmer-check/) · [Eigenbeleg](https://hmsk.life/tools/eigenbeleg/) · [Mileage](https://hmsk.life/tools/mileage/) · [UK Making Tax Digital](https://hmsk.life/tools/mtd-checker/) · [US estimated tax](https://hmsk.life/tools/us-estimated-tax/) · [Pension duty check](https://hmsk.life/tools/altersvorsorgepflicht/) · [FinTrack](https://hmsk.life/tools/fintrack/) · [Skew Map](https://hmsk.life/tools/skew-map/) |
+| **Life in Germany** | [Moving to Germany](https://hmsk.life/tools/germany-expat/) · [Utility bill check](https://hmsk.life/tools/nebenkosten-check/) · [Cancellation letters](https://hmsk.life/tools/kuendigung/) · [Driving licence cost](https://hmsk.life/tools/fuehrerschein-kosten/) |
+| **Everyday** | [PDF toolkit](https://hmsk.life/tools/pdf-toolkit/) · [Image compressor](https://hmsk.life/tools/image-compressor/) · [QR codes](https://hmsk.life/tools/qr-code/) · [CV builder](https://hmsk.life/tools/cv-builder/) · [Habit tracker](https://hmsk.life/tools/habit-tracker/) · [Subscriptions](https://hmsk.life/tools/subscription-tracker/) |
+| **AI, with your own key** | [FAQ chatbot](https://hmsk.life/tools/faq-chatbot/) · [Content Studio](https://hmsk.life/tools/content-studio/) |
 
-### IT and Service Management
+</details>
 
-![ServiceNow](https://img.shields.io/badge/ServiceNow-12AB6B?style=for-the-badge&logo=servicenow&logoColor=white)
-![Nexthink](https://img.shields.io/badge/Nexthink%20Certified-0066CC?style=for-the-badge&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+## Background
 
----
+- **Now**: co-founder and CEO, [Brandilyst](https://brandilyst.de) (Germany). Founder, [Sourcechain Solutions](https://www.sourcechainsolutions.com) (Portugal)
+- **2024 to 2025**: IT Consultant, GSK, Germany
+- **2020 to 2024**: IT Support Specialist, Marelli, Reutlingen. Reworked global IT asset management, **35% less downtime**
+- **2020**: IT Support Consultant, Huntsman Corporation, Basel. Moved **2,300+ devices** from Windows 7 to 10
+- BSc Electrical and Electronics Engineering, Rhine-Waal University (Germany) and University of Lahore (Pakistan)
 
-## Key Projects
+## Work with me
 
-| Project | Description | Stack |
-|:---|:---|:---|
-| [Einfach-Fahrschule](https://einfach-fahrschule.de) | Multi-tenant AI SaaS for German driving schools | TypeScript, Next.js, PostgreSQL, AI |
-| FinTrack | Personal finance tracker with smart categorization | TypeScript, Next.js |
-| [BrandiLyst](https://brandilyst.de) | Full-stack SaaS and branding platform | TypeScript, React |
-| HMSK-Hub | Centralized founder hub for tools and workflows | Multi-tech |
-| IT Asset Management Overhaul | Global ITAM transformation at Marelli — 35% less downtime | ITIL, ServiceNow |
-| OS Migration Huntsman Corp | Migrated 2300+ devices Win7 to Win10, 40% fewer vulnerabilities | Windows, SCCM |
-
----
-
-## Experience Timeline
-
-```
-2025 - Present  |  Co-Founder and CEO — Brandilyst — Germany (Remote)
-2023 - Present  |  Founder — Sourcechain Solutions — Lisbon, Portugal (Remote)
-2024 - 2025     |  IT Consultant — GSK — Germany
-2020 - 2024     |  IT Support Specialist — Marelli — Reutlingen, Germany
-Jul-Sep 2020    |  IT Support Consultant — Huntsman Corporation — Basel, Switzerland
-```
-
----
-
-## Coding Activity
-
-I build with GitHub commits and Claude AI vibe coding. The contribution graph shows my GitHub commits. The Claude table shows the AI-assisted sessions behind those commits.
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shazi1212&theme=radical&hide_border=true&background=0d1117&ring=F5C518&fire=F5C518&currStreakLabel=F5C518)](https://github.com/Shazi1212)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Shazi1212&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=F5C518&text_color=ffffff&langs_count=8&count_private=true)](https://github.com/Shazi1212)
-
----
-
-## Claude AI Vibe Coding Stats
-
-| Metric | Value |
-|:---|:---:|
-| Sessions | 23 |
-| Messages | 14,800 |
-| Total Tokens | 3.2M — ~4x War and Peace |
-| Active Days | 13 |
-| Peak Hour | 15:00 |
-| Longest Streak | 6 days |
-| Favourite Model | Claude Opus 4.6 |
-
-> Every commit in the graph above was planned, reviewed, or pair-programmed with Claude.
-
----
-
-## Contribution Graph
-
-<div align="center">
-
-![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Shazi1212&theme=tokyo-night&hide_border=true&area=true&custom_title=Sharoz+GitHub+Contribution+Graph&color=F5C518&line=F5C518&point=ffffff)
-
-</div>
-
----
-
-## Education and Certifications
-
-- 🎓 BSc Electrical and Electronics Engineering — Rhine-Waal University, Germany
-- 🎓 BSc Electrical and Electronics Engineering — University of Lahore, Pakistan
-- ✅ Certified Nexthink Associate — Nexthink (Apr 2026)
-- ✅ Powerful Custom GPTs — LinkedIn Learning (Sep 2024)
-
----
-
-## Connect
-
-[![Personal Hub](https://img.shields.io/badge/hmsk.life-1a1a2e?style=for-the-badge)](https://hmsk.life)
-[![Brandilyst](https://img.shields.io/badge/brandilyst.de-F5C518?style=for-the-badge&logoColor=000000)](https://brandilyst.de)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hafiz%20Sharoz%20Khalid-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hmskconnect)
-[![GitHub](https://img.shields.io/badge/GitHub-Shazi1212-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shazi1212)
-
----
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,8,30&height=120&section=footer)
-
-*AI transformation is not about flashy ideas. It is about making existing operations smarter without breaking what already works.*
-
-**— Hafiz Muhammad Sharoz Khalid**
-
-![Built from Germany](https://img.shields.io/badge/Built%20with%20love%20from-Germany-F5C518?style=for-the-badge)
-
-</div>
+Bring one task your team repeats every week. I will tell you whether it is worth automating, and what it would take. **[Write to me](https://brandilyst.de/contact.html)** or message me on [LinkedIn](https://linkedin.com/in/hmskconnect).
